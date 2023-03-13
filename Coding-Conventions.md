@@ -1,5 +1,15 @@
 For the sake of consistency, please use the following conventions when programming.
 
+## Spacing
+
+- Use tabs for indentation, indent any time you enter a class, or method.
+
+- If you are constructing something with more than three parameters, make each parameter on a new line, and indent them.
+
+- If a line is long enough where it's getting to around 2/3 of the way to the end of your screen, find a spot where you might be able to split it into two lines
+
+- When you are performing an operation on a variable (+, -, *, /, =, ==, etc) put a space between the variable name and the operator (i.e. 1 + 1 **not** 1+1)
+
 ## Naming Conventions
 |Object Type|Case|Example|
 |---|---|---|
