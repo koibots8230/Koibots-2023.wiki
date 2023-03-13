@@ -2,6 +2,8 @@ For the sake of consistency, please use the following conventions when programmi
 
 ## Spacing
 
+Note: The ones under the spacing section are ideas, they aren't used quite yet
+
 - Use the tab button for indentation, indent any time there is a "{" and unindent when there is a "}".
 
 - If you are constructing something with more than three parameters, make each parameter on a new line, and indent them.
