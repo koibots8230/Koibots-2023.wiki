@@ -2,7 +2,7 @@ For the sake of consistency, please use the following conventions when programmi
 
 ## Spacing
 
-- Use the tab button for indentation, indent any time you enter a class or method.
+- Use the tab button for indentation, indent any time there is a "{" and unindent when there is a "}".
 
 - If you are constructing something with more than three parameters, make each parameter on a new line, and indent them.
 
