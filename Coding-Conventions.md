@@ -10,6 +10,8 @@ For the sake of consistency, please use the following conventions when programmi
 
 - When you are performing an operation on a variable (+, -, *, /, =, ==, etc) put a space between the variable name and the operator (i.e. 1 + 1 **not** 1+1)
 
+**Note: VS code has a "Format Document" thing you can run by pressing F1 and searching for it**
+
 ## Naming Conventions
 |Object Type|Case|Example|
 |---|---|---|
