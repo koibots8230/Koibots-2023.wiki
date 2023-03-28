@@ -19,3 +19,7 @@ Note: The ones under the spacing section are ideas, they aren't used quite yet
 |Methods|Lower Camel Case|lowerCamelCase|
 |Variables|Lower Camel Case|lowerCamelCase|
 |Classes|Upper Camel Case|UpperCamelCase|
+
+## Other
+
+- Your code should explain itself - **You shouldn't need to have comments in your code** (other than general section labling, as shown in constants and most subsystems)
